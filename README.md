@@ -1,6 +1,6 @@
-# Novara Learning — Landing Page Template
+# Kavira Learning — Landing Page Template
 
-Template landing page untuk corporate learning dengan satu fokus konversi: menjadwalkan konsultasi gratis. Dibuat sebagai proyek portofolio oleh Yanuar Ramadhan, sebagai pasangan dari [Novara Learning Company Website Template](https://github.com/yanuarmdhn/novara-learning-template).
+Template landing page corporate learning, dibuat sebagai proyek portofolio oleh Yanuar Ramadhan.
 
 **Live demo:** https://yanuarmdhn.github.io/novara-learning-landing-page/
 
@@ -8,35 +8,29 @@ Template landing page untuk corporate learning dengan satu fokus konversi: menja
 
 ### Desktop
 
-![Preview desktop landing page Novara Learning](screenshots/preview-desktop.png)
+![Preview desktop Kavira Digital](screenshots/preview-desktop.png)
 
 ### Mobile
 
-<img src="screenshots/preview-mobile.png" alt="Preview mobile landing page Novara Learning" width="320">
+<img src="screenshots/preview-mobile.png" alt="Preview mobile Kavira Digital" width="320">
 
 ## Tentang proyek
 
-Berbeda dengan company website yang memperkenalkan perusahaan secara lengkap, landing page ini dirancang sebagai alur persuasi satu halaman: hero dengan call to action utama, masalah yang dihadapi perusahaan, manfaat, paket program, cara kerja, testimoni, FAQ, dan form konsultasi. Semua tombol mengarah ke satu tujuan yang sama.
+Landing page Kavira Digital, kelas online delapan minggu buat karyawan kantor: spreadsheet, slide, dokumen bareng, dan memakai AI. Satu tujuan konversi, minta jadwal ngobrol. Gaya editorial hangat, ivory, serif, dan clay, dengan foto asli.
 
 ## Fitur
 
-- Hero dengan panel dashboard pembelajaran dan statistik
-- Trust strip nama klien
-- Bagian pain points dan manfaat
-- Tiga paket program: Live Learning, Digital Learning, dan Learning Studio
-- Cara kerja empat langkah, dari asesmen sampai laporan dampak
-- Testimoni klien dengan rating
-- FAQ accordion
-- Form konsultasi dengan validasi dan modal terima kasih
-- Tombol WhatsApp melayang dan sticky CTA bar di mobile
-- Responsif untuk desktop dan mobile
+- Hero dengan panel jadwal delapan minggu, dibagi empat blok
+- Tiga paket harga, tombol paket mengisi pilihan di form
+- Bagian materi dengan foto kelas
+- Tanya jawab, form konsultasi dengan validasi per kolom
+- Form menyusun draf email siap kirim, tidak mengklaim terkirim
+- Menu mobile dialog, responsif desktop dan mobile
 
 ## Teknologi
 
-- HTML5
-- CSS3 (gradasi biru, ungu, dan pink, kartu membulat, layout responsif)
-- JavaScript vanilla untuk FAQ accordion, validasi form, modal, dan smooth scroll
-- Google Fonts
+- HTML5, CSS3, JavaScript vanilla, tanpa library
+- Foto di `assets/`, Google Fonts (Newsreader dan Public Sans)
 
 ## Cara menjalankan
 
@@ -50,7 +44,7 @@ Lalu buka `http://localhost:8000`.
 
 ## Kustomisasi
 
-Headline, paket program, testimoni, FAQ, dan detail kontak dapat disesuaikan langsung di `index.html`. Form saat ini menampilkan modal terima kasih dan dapat dihubungkan ke layanan form atau CRM pilihan.
+Nama brand, teks, paket dan harga, materi, foto di `assets/`, dan alamat email tujuan form dapat disesuaikan langsung di `index.html`.
 
 ## Lisensi
 

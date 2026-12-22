@@ -1,900 +1,366 @@
 <!doctype html>
-<html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
-<meta name="description" content="Novara Learning — partner corporate learning untuk training tim yang terukur. Jadwalkan konsultasi gratis untuk perusahaan Anda.">
-<link rel="icon" href="data:,">
-<title>Novara Learning — Training Tim yang Hasilnya Terukur</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light"><link rel="icon" href="data:,">
+<title>Kavira Digital — Delapan minggu, tim Anda lebih beres kerja pakai komputer</title>
+<meta name="description" content="Kelas online buat karyawan kantor. Belajar spreadsheet, bikin slide, kerja dokumen bareng, dan memakai AI, ketemu fasilitator dua kali seminggu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#0b2a5b; --ink:#17233b; --muted:#5b6b84; --blue:#1d4ed8; --sky:#38bdf8;
-  --violet:#7c3aed; --magenta:#e91e8c; --pink:#ff5da2; --bg:#f7f9ff; --card:#fff;
-  --line:#e3e9f6; --grad:linear-gradient(100deg,#2196f3 0%,#7c3aed 52%,#e91e8c 100%);
-  --shadow:0 18px 45px rgba(23,43,99,.12); --radius:24px;
-  --wa:#22c15e;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-img,svg{display:block}
-a{color:var(--blue)}
-button{font:inherit;cursor:pointer;min-height:36px}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-section{padding:84px 0}
-h1,h2,h3{color:var(--navy);line-height:1.15;margin:0}
-h2{font-size:clamp(1.85rem,4vw,2.65rem);font-weight:800;text-align:center;letter-spacing:-.02em}
-.rule{width:110px;height:4px;border-radius:99px;background:var(--grad);margin:18px auto 0}
-.lede{text-align:center;color:var(--muted);max-width:780px;margin:20px auto 0;font-size:1.05rem}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.btn{display:inline-flex;align-items:center;gap:9px;justify-content:center;padding:14px 30px;border-radius:99px;border:0;font-weight:700;text-decoration:none;transition:transform .18s,box-shadow .18s;min-height:52px;font-size:1rem;text-align:center}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--grad);color:#fff;box-shadow:0 14px 30px rgba(124,58,237,.35)}
-.btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line);box-shadow:0 8px 22px rgba(23,43,99,.07)}
-.btn-white{background:#fff;color:var(--violet);box-shadow:0 14px 30px rgba(0,0,0,.18)}
-:focus-visible{outline:3px solid rgba(56,189,248,.65);outline-offset:2px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#eef2ff;color:var(--violet);font-weight:700;font-size:.82rem;letter-spacing:.04em;padding:7px 16px;border-radius:99px}
-.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--grad)}
-.center{text-align:center}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Public Sans",system-ui,sans-serif;background:#141412;color:#1a1a17;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid #a94e28;outline-offset:3px}
+.skip{position:absolute;left:16px;top:-60px;z-index:90;background:#fff;color:#111;padding:12px 18px;border-radius:8px;font-weight:600}
+.skip:focus{top:12px}
+img{display:block;max-width:100%;height:auto}
 
-/* Top ribbon + header */
-.template-bar{background:var(--navy);color:#dbeafe;font-size:.82rem;text-align:center;padding:8px 16px}
-.template-bar strong{color:#fff;background:var(--magenta);border-radius:99px;padding:2px 12px;margin-right:8px;font-size:.72rem;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase}
-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.header-in{display:flex;align-items:center;gap:20px;padding:12px 0}
-.logo{text-decoration:none;line-height:1.05;flex:none;display:flex;align-items:center;gap:11px}
-.logo-badge{width:44px;height:44px;border-radius:14px;background:var(--grad);display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.3rem;box-shadow:0 10px 22px rgba(233,30,140,.35)}
-.logo-name{font-size:1.4rem;font-weight:800;letter-spacing:.03em;color:var(--magenta)}
-.logo-name small{display:block;font-size:.66rem;letter-spacing:.34em;color:var(--violet);font-weight:800}
-nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
-nav.main>a{color:var(--navy);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 14px;border-radius:99px;min-height:40px;display:inline-flex;align-items:center}
-nav.main>a:hover{background:#eef4ff}
-.header-cta{margin-left:10px;padding:11px 24px;min-height:46px;font-size:.95rem}
-.burger{display:none;margin-left:auto;width:46px;height:46px;border:1.5px solid var(--line);background:#fff;border-radius:14px;place-items:center}
-.burger svg{width:22px;height:22px;stroke:var(--navy)}
-.mobile-nav{display:none;border-top:1px solid var(--line);padding:10px 0 18px}
-.mobile-nav.open{display:block}
-.mobile-nav a{display:block;padding:13px 6px;color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
-.mobile-nav .btn{width:100%;margin-top:14px}
+/* Bilah preview */
+.controls{background:#141412;color:#f2f1ec;padding:12px 16px}
+.controls-in{max-width:1180px;margin:auto;display:flex;gap:12px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ctl{font-size:13px;font-weight:600;color:#b9b8b0}
+.seg{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.seg button{background:transparent;color:#e6e5de;border:1px solid #44443e;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500;min-height:44px}
+.seg button:hover{border-color:#8a897f}
+.seg button[aria-pressed="true"]{background:#f2f1ec;color:#141412;border-color:#f2f1ec}
+.note{max-width:1180px;margin:10px auto 0;font-size:14px;line-height:1.55;color:#c9c8bf}
+.note b{color:#fff}
+.controls :focus-visible,#menuDialog :focus-visible{outline-color:#f0c9b4}
 
-/* Hero */
-.hero{position:relative;overflow:hidden;padding:72px 0 64px;background:
-  radial-gradient(720px 420px at 88% -10%,rgba(233,30,140,.16),transparent 62%),
-  radial-gradient(760px 460px at -8% 8%,rgba(33,150,243,.18),transparent 62%),
-  radial-gradient(560px 380px at 52% 115%,rgba(124,58,237,.14),transparent 62%),
-  var(--bg)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;position:relative}
-.hero h1{font-size:clamp(2.15rem,5vw,3.55rem);font-weight:800;letter-spacing:-.025em;margin-top:20px}
-.hero .sub{color:var(--muted);font-size:1.12rem;margin:22px 0 0;max-width:560px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-.hero-note{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:.9rem;margin-top:18px}
-.hero-note svg{width:18px;height:18px;stroke:var(--wa);flex:none}
-.stats{display:flex;gap:38px;margin-top:42px;flex-wrap:wrap}
-.stat b{display:block;font-size:1.85rem;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.1}
-.stat>span{color:var(--muted);font-size:.88rem;font-weight:600}
+/* Tema A: Warm Editorial */
+#site{--bg:#f0eee6;--surface:#faf9f4;--ink:#1a1a17;--muted:#55534c;--line:#d8d2c2;--cta:#a94e28;--soft:#f7e8d8;background:var(--bg);color:var(--ink);overflow:hidden}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:500;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.2vw,64px);line-height:1.07}
+h2{font-size:clamp(29px,4vw,44px);line-height:1.16}
+h3{font-size:21px;line-height:1.32}
+p{line-height:1.68}
+.lead{font-size:18px;color:var(--muted)}
+.label{font-size:14px;font-weight:600;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--cta);color:#fff;border:2px solid var(--cta);border-radius:8px 8px 16px 16px;padding:13px 24px;font-weight:600;font-size:15.5px;text-decoration:none;min-height:50px;line-height:1.2;text-align:center;transition:background .18s,border-color .18s}
+.btn:hover{background:#8f3f1f;border-color:#8f3f1f}
+.ghost{display:inline-flex;align-items:center;min-height:50px;padding:12px 2px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--ink);line-height:1.2}
+.ghost:hover{color:var(--cta);border-color:var(--cta)}
+.actions{display:flex;gap:12px 24px;align-items:center;flex-wrap:wrap}
 
-/* Hero visual */
-.hero-visual{position:relative;padding:30px 6px 34px}
-.dash{background:#fff;border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:24px;position:relative;z-index:2}
-.dash-head{display:flex;align-items:center;gap:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.dot{width:11px;height:11px;border-radius:50%}
-.dash-head span{margin-left:8px;font-weight:700;color:var(--navy);font-size:.92rem}
-.dash-head em{margin-left:auto;font-style:normal;font-size:.75rem;font-weight:700;color:var(--violet);background:#f3efff;padding:4px 12px;border-radius:99px}
-.dash-title{font-weight:800;color:var(--navy);margin:18px 0 2px;font-size:1.02rem}
-.dash-sub{color:var(--muted);font-size:.85rem;margin:0}
-.chart{display:flex;align-items:flex-end;gap:12px;height:132px;margin:22px 4px 6px}
-.bar{flex:1;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--sky),var(--blue));min-height:14px;transition:height .7s cubic-bezier(.22,1,.36,1)}
-.bar:nth-child(3){background:linear-gradient(180deg,#a78bfa,var(--violet))}
-.bar:nth-child(5){background:linear-gradient(180deg,var(--pink),var(--magenta))}
-.chart-labels{display:flex;gap:12px;margin:0 4px;color:var(--muted);font-size:.72rem;font-weight:600}
-.chart-labels span{flex:1;text-align:center}
-.progress-row{display:flex;align-items:center;gap:14px;margin-top:18px}
-.avatar{width:40px;height:40px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.85rem;flex:none}
-.avatar.b{background:linear-gradient(135deg,var(--sky),var(--violet))}
-.avatar.c{background:linear-gradient(135deg,var(--violet),var(--pink))}
-.progress-meta{flex:1;min-width:0}
-.progress-meta b{display:block;color:var(--navy);font-size:.9rem;line-height:1.3}
-.track{height:8px;border-radius:99px;background:#edf1fb;margin-top:6px;overflow:hidden}
-.fill{height:100%;border-radius:99px;background:var(--grad);transition:width .8s cubic-bezier(.22,1,.36,1)}
-.progress-row output{font-weight:800;color:var(--violet);font-size:.92rem}
-.float-card{position:absolute;z-index:3;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:13px 18px;display:flex;align-items:center;gap:12px}
-.float-card .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
-.float-card .ic svg{width:20px;height:20px;stroke:#fff}
-.float-card b{display:block;color:var(--navy);font-size:1.05rem;line-height:1.2}
-.float-card span{color:var(--muted);font-size:.78rem;font-weight:600}
-.float-a{top:0;right:2px}
-.float-a .ic{background:linear-gradient(135deg,var(--violet),var(--magenta))}
-.float-b{bottom:0;left:0}
-.float-b .ic{background:linear-gradient(135deg,var(--sky),var(--blue))}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.float-a{animation:floaty 5s ease-in-out infinite}
-.float-b{animation:floaty 6s ease-in-out 1s infinite}
+/* Navigasi */
+nav.site{max-width:1180px;margin:auto;display:flex;align-items:center;gap:16px;padding:18px 20px;border-bottom:1px solid var(--line)}
+.brand{font-family:"Newsreader",Georgia,serif;font-size:22px;font-weight:600;text-decoration:none;display:inline-flex;gap:11px;align-items:center;margin-right:auto;min-height:44px;line-height:1.1}
+.mark{width:34px;height:34px;flex:none;display:grid;place-items:center;font-size:17px;background:var(--ink);color:var(--bg);border-radius:50%;line-height:1}
+.navlinks{display:flex;gap:6px;align-items:center}
+.navlinks a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;line-height:1}
+.navlinks a:hover{background:rgba(110,110,95,.15)}
+nav .btn{padding:10px 19px;min-height:44px;font-size:14.5px}
+.menu-btn{display:none;background:transparent;color:inherit;border:1.5px solid currentColor;border-radius:999px;padding:9px 18px;font-weight:600;min-height:44px}
 
-/* Trust strip */
-.trust{padding:38px 0 8px}
-.trust p{text-align:center;color:var(--muted);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 24px}
-.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 44px}
-.client{display:flex;align-items:center;gap:10px;color:#8fa0bd;font-weight:800;font-size:1rem;white-space:nowrap}
-.client i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#c7d6f5,#e4d7fb);display:grid;place-items:center;font-style:normal;font-size:.8rem;color:var(--navy)}
+/* Hero dengan foto asli */
+.hero{padding:56px 0 52px}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:start}
+.hero .label{display:block;margin-bottom:18px}
+.hero .lead{margin:22px 0 30px;max-width:600px}
+.hero-photo{align-self:start}
+.hero-photo .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo figcaption{font-size:13.5px;color:var(--muted);padding:12px 4px 0;line-height:1.55}
+figure{margin:0}
 
-/* Cards */
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
-.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:52px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;box-shadow:0 10px 30px rgba(23,43,99,.06)}
-.card h3{font-size:1.14rem;font-weight:800;margin:18px 0 8px}
-.card p{color:var(--muted);margin:0;font-size:.96rem}
-.icon-badge{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:#eef4ff}
-.icon-badge svg{width:26px;height:26px;stroke:var(--blue)}
-.icon-badge.violet{background:#f3efff}.icon-badge.violet svg{stroke:var(--violet)}
-.icon-badge.pink{background:#ffeef6}.icon-badge.pink svg{stroke:var(--magenta)}
-.icon-badge.sky{background:#e8f7ff}.icon-badge.sky svg{stroke:#0284c7}
-.pain .icon-badge{background:#fff1f2}.pain .icon-badge svg{stroke:#e11d48}
-.alt{background:#fff;border-block:1px solid var(--line)}
+/* Panel jadwal angkatan */
+.panel{background:var(--soft);border-radius:24px;padding:24px;margin-top:36px}
+.panel h2{font-family:"Public Sans",sans-serif;font-size:16px;font-weight:700;letter-spacing:0;margin-bottom:6px}
+.panel .sub{color:var(--muted);font-size:14px;margin:0 0 14px;line-height:1.55}
+.prow{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:15px 0;border-top:1px solid #e2cdb4;align-items:baseline}
+.prow b{font-size:16px}
+.prow span{color:var(--muted);font-size:14px;line-height:1.5}
+.prow .when{grid-column:1}
+.status{grid-row:1;grid-column:2;font-size:13px;font-weight:700;color:#8f3f1f;background:#fff;border-radius:999px;padding:5px 12px;white-space:nowrap}
 
-/* Programs */
-.program{display:flex;flex-direction:column;position:relative}
-.program .tag{align-self:flex-start;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);background:#f3efff;padding:5px 13px;border-radius:99px}
-.program h3{font-size:1.35rem;margin-top:16px}
-.program .desc{margin-top:8px}
-.program .capacity{margin-top:16px;font-weight:700;color:var(--navy);font-size:.92rem}
-.program ul{list-style:none;margin:18px 0 26px;padding:0;display:grid;gap:11px;flex:1}
-.program li{display:flex;gap:10px;color:var(--ink);font-size:.95rem;align-items:flex-start}
-.program li svg{width:19px;height:19px;stroke:var(--wa);flex:none;margin-top:3px}
-.program .btn{width:100%}
-.program.featured{background:linear-gradient(165deg,var(--navy) 0%,#3b1d7a 58%,#7a1450 100%);border:0;color:#fff;box-shadow:0 28px 55px rgba(59,29,122,.38)}
-@media(min-width:961px){.program.featured{transform:translateY(-14px)}}
-.program.featured h3,.program.featured .capacity{color:#fff}
-.program.featured p,.program.featured li{color:#e2e8f8}
-.program.featured .tag{background:var(--grad);color:#fff}
-.popular{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-weight:800;font-size:.8rem;padding:7px 20px;border-radius:99px;box-shadow:0 10px 24px rgba(233,30,140,.4);white-space:nowrap}
+/* Fakta operasional */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px;border-top:2px solid var(--ink);padding-top:24px}
+.fact strong{font-family:"Newsreader",Georgia,serif;font-size:36px;font-weight:500;display:block;line-height:1.1;font-variant-numeric:tabular-nums}
+.fact span{color:var(--muted);font-size:14.5px;line-height:1.55;display:block;margin-top:7px;max-width:230px}
 
-/* Steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;position:relative}
-.steps::before{content:"";position:absolute;top:29px;left:12%;right:12%;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--sky),var(--violet),var(--pink));opacity:.35}
-.step{text-align:center;padding:0 8px;position:relative}
-.step-num{width:58px;height:58px;margin:0 auto;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;font-size:1.25rem;display:grid;place-items:center;box-shadow:0 14px 28px rgba(124,58,237,.35);border:5px solid var(--bg);position:relative;z-index:1}
-.step h3{font-size:1.08rem;font-weight:800;margin:18px 0 8px}
-.step p{color:var(--muted);margin:0;font-size:.94rem}
+/* Section */
+section.block{padding:68px 0}
+.head{display:grid;grid-template-columns:minmax(0,640px) minmax(0,400px);justify-content:space-between;gap:16px 40px;align-items:end;margin-bottom:40px}
+.head p{color:var(--muted);margin:0;font-size:16px}
 
-/* Testimonials */
-.quote{display:flex;flex-direction:column}
-.stars{color:#f59e0b;font-size:1.05rem;letter-spacing:3px}
-.quote blockquote{margin:16px 0 24px;color:var(--ink);font-size:1rem;flex:1}
-.quote-who{display:flex;align-items:center;gap:13px}
-.quote-who b{display:block;color:var(--navy);line-height:1.3}
-.quote-who span{color:var(--muted);font-size:.87rem}
+/* Program: foto asli per program */
+.program-list{border-top:2px solid var(--ink)}
+.program{display:grid;grid-template-columns:300px minmax(0,1.3fr) minmax(0,.9fr);gap:16px 36px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
+.program:last-child{border-bottom:0}
+.program .ph{border-radius:18px;overflow:hidden;align-self:start;aspect-ratio:4/3}
+.program .ph img{width:100%;height:100%;object-fit:cover}
+.program p{color:var(--muted);margin:9px 0 0;font-size:15.5px;max-width:520px}
+.program dl{margin:0;display:grid;gap:12px}
+.program dt{font-size:13px;font-weight:700;color:var(--muted)}
+.program dd{margin:3px 0 0;font-size:15px;line-height:1.55}
+.program .dur{font-family:"Newsreader",Georgia,serif;font-size:23px;line-height:1.2;margin-top:16px}
+.program .dur span{display:block;font-family:"Public Sans",sans-serif;font-size:14px;color:var(--muted);margin-top:5px;line-height:1.5}
 
-/* FAQ */
-.faq-list{max-width:820px;margin:48px auto 0;display:grid;gap:14px}
-.faq{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.faq button{width:100%;background:none;border:0;text-align:left;padding:20px 24px;font-weight:700;color:var(--navy);font-size:1rem;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
-.faq .chev{flex:none;width:30px;height:30px;border-radius:50%;background:#eef4ff;display:grid;place-items:center;transition:transform .25s}
-.faq .chev svg{width:16px;height:16px;stroke:var(--violet)}
-.faq.open .chev{transform:rotate(180deg)}
-.faq-body{display:none;padding:0 24px 22px;color:var(--muted)}
-.faq.open .faq-body{display:block}
+/* Langkah kerja */
+ol.steps{list-style:none;counter-reset:step;margin:0;padding:0;border-top:2px solid var(--ink)}
+ol.steps li{counter-increment:step;display:grid;grid-template-columns:64px minmax(0,.9fr) minmax(0,1.3fr);gap:14px 28px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+ol.steps li:last-child{border-bottom:0}
+ol.steps li::before{content:counter(step);font-family:"Newsreader",Georgia,serif;font-size:30px;line-height:1.1;color:var(--cta)}
+ol.steps p{color:var(--muted);margin:0;font-size:15.5px}
 
-/* Lead form */
-.lead{background:
-  radial-gradient(700px 420px at 100% 0%,rgba(233,30,140,.14),transparent 60%),
-  radial-gradient(700px 420px at 0% 100%,rgba(33,150,243,.16),transparent 60%),
-  #fff;border-block:1px solid var(--line)}
-.lead-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:start}
-.lead-copy h2{text-align:left}
-.lead-copy .rule{margin-left:0}
-.lead-copy>p{color:var(--muted);margin:20px 0 0;font-size:1.05rem}
-.lead-points{list-style:none;margin:28px 0;padding:0;display:grid;gap:14px}
-.lead-points li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--navy)}
-.lead-points svg{width:22px;height:22px;stroke:var(--wa);flex:none;margin-top:2px}
-.contact-card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:grid;gap:14px}
-.contact-row{display:flex;gap:13px;align-items:center;color:var(--ink);text-decoration:none;font-weight:600;min-height:40px}
-.contact-row .ic{width:40px;height:40px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;flex:none}
-.contact-row .ic svg{width:19px;height:19px;stroke:var(--violet)}
-.contact-row small{display:block;color:var(--muted);font-weight:600;font-size:.78rem}
-form.lead-form{background:#fff;border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:34px}
-form.lead-form h3{font-size:1.3rem;font-weight:800}
-form.lead-form>p{color:var(--muted);margin:8px 0 24px;font-size:.95rem}
-.field{margin-bottom:18px}
-.field label{display:block;font-weight:700;color:var(--navy);font-size:.92rem;margin-bottom:7px}
-.field input,.field select,.field textarea{width:100%;font:inherit;color:var(--ink);background:#fbfcff;border:1.5px solid var(--line);border-radius:14px;padding:13px 16px;min-height:50px}
-.field textarea{min-height:104px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--violet);box-shadow:0 0 0 4px rgba(124,58,237,.14);background:#fff}
-.field.invalid input,.field.invalid select{border-color:#e11d48;box-shadow:0 0 0 4px rgba(225,29,72,.12)}
-.field .err{display:none;color:#e11d48;font-size:.83rem;font-weight:600;margin-top:6px}
-.field.invalid .err{display:block}
-.form-2col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-form .btn{width:100%;margin-top:6px}
-.form-privacy{color:var(--muted);font-size:.83rem;text-align:center;margin:16px 0 0}
+/* Laporan 30 hari */
+.report{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;align-items:start}
+.report .lead{margin:18px 0 26px;max-width:440px}
+.report .ph{border-radius:18px;overflow:hidden;aspect-ratio:16/10}
+.report .ph img{width:100%;height:100%;object-fit:cover}
+.report-table{background:var(--soft);border-radius:24px;padding:8px 26px}
+.report-table .rrow{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid #e2cdb4}
+.report-table .rrow:last-child{border-bottom:0}
+.report-table b{font-size:15.5px}
+.report-table span{color:var(--muted);font-size:15px;line-height:1.6}
 
-/* Final CTA + footer */
-.final-cta{padding:0 0 84px}
-.cta-band{background:var(--grad);border-radius:32px;padding:58px 40px;text-align:center;color:#fff;box-shadow:0 30px 60px rgba(124,58,237,.35);position:relative;overflow:hidden}
-.cta-band::before,.cta-band::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.14)}
-.cta-band::before{width:280px;height:280px;top:-150px;left:-70px}
-.cta-band::after{width:340px;height:340px;bottom:-210px;right:-90px}
-.cta-band h2{color:#fff;position:relative;z-index:1}
-.cta-band p{color:#f3efff;max-width:640px;margin:18px auto 30px;position:relative;z-index:1}
-.cta-band .btn{position:relative;z-index:1}
-footer{background:var(--navy);color:#c7d6f5;padding:52px 0 34px}
-.footer-grid{display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between;align-items:flex-start}
-footer .logo-name{color:#fff}
-footer .logo-name small{color:var(--pink)}
-.footer-about{max-width:360px;margin:16px 0 0;font-size:.94rem}
-.footer-col h4{color:#fff;margin:0 0 14px;font-size:1rem}
-.footer-col a,.footer-col span{display:flex;align-items:center;min-height:36px;color:#c7d6f5;text-decoration:none;font-size:.94rem}
-.footer-col a:hover{color:#fff}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:40px;padding-top:24px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.88rem}
+/* Harga */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.card h3{font-size:23px}
+.card .for{color:var(--muted);margin:0;font-size:15px}
+.price{font-family:"Newsreader",Georgia,serif;font-size:36px;line-height:1.15;font-variant-numeric:tabular-nums}
+.price small{font-family:"Public Sans",sans-serif;font-size:14px;font-weight:500;color:var(--muted)}
+.card.pop{background:var(--soft);border:0}
+.pop-tag{align-self:flex-start;font-size:13px;font-weight:700;background:var(--ink);color:var(--bg);padding:6px 12px;border-radius:999px}
+ul.tick{list-style:none;margin:0;padding:0;display:grid;gap:11px;color:var(--muted);font-size:15px;line-height:1.55;flex:1}
+ul.tick li{padding-left:26px;position:relative}
+ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--ink);font-weight:700}
+.card .btn,.card .outline{width:100%;margin-top:auto}
+.outline{display:inline-flex;align-items:center;justify-content:center;min-height:50px;border:2px solid var(--ink);border-radius:8px 8px 16px 16px;background:transparent;color:var(--ink);font-weight:600;text-decoration:none;padding:12px 18px;line-height:1.2;text-align:center}
+.outline:hover{background:var(--soft)}
 
-/* Floating WA + mobile CTA */
-.wa-float{position:fixed;right:22px;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 16px 34px rgba(34,193,94,.45);text-decoration:none;transition:transform .18s}
-.wa-float:hover{transform:translateY(-3px)}
-.wa-float svg{width:30px;height:30px;fill:#fff}
-.mobile-cta{display:none}
+/* Materi mingguan */
+.materi-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:44px;align-items:start}
+.materi-grid .ph{border-radius:18px;overflow:hidden;position:sticky;top:24px;align-self:start;aspect-ratio:4/5}
+.materi-grid .ph img{width:100%;height:100%;object-fit:cover}
+ol.weeks{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+ol.weeks li{display:grid;grid-template-columns:110px minmax(0,.85fr) minmax(0,1.25fr);gap:12px 26px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+ol.weeks li:last-child{border-bottom:0}
+.week{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+ol.weeks p{color:var(--muted);margin:0;font-size:15.5px}
 
-/* Modal */
-.modal-backdrop{position:fixed;inset:0;background:rgba(11,42,91,.55);backdrop-filter:blur(4px);z-index:100;display:none;place-items:center;padding:20px}
-.modal-backdrop.open{display:grid}
-.modal{background:#fff;border-radius:28px;max-width:440px;width:100%;padding:38px 34px;text-align:center;box-shadow:var(--shadow)}
-.modal .check{width:74px;height:74px;margin:0 auto 20px;border-radius:50%;background:var(--grad);display:grid;place-items:center;box-shadow:0 16px 34px rgba(124,58,237,.4)}
-.modal .check svg{width:36px;height:36px;stroke:#fff}
-.modal h3{font-size:1.4rem;font-weight:800}
-.modal p{color:var(--muted);margin:12px 0 26px}
-.modal .btn{width:100%}
+/* FAQ dan formulir */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.faq{border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:16.5px;line-height:1.45;padding:19px 40px 19px 0;position:relative;min-height:56px;display:flex;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{color:var(--muted);padding:0 0 22px}
+.faq .ans p{margin:0}
+form{display:grid;gap:16px;background:var(--surface);border-radius:18px;padding:28px}
+label{font-size:14.5px;font-weight:600;display:grid;gap:7px}
+input,select,textarea{background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:13px 14px;min-height:50px;width:100%;font-size:16px}
+select{appearance:none;-webkit-appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2355534c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px 16px}
+input:focus,select:focus,textarea:focus{border-color:var(--cta)}
+[aria-invalid="true"]{border-color:#a13d14!important}
+.err{color:#a13d14;font-size:13.5px;font-weight:500;display:none}
+.form-note{color:var(--muted);font-size:13.5px;line-height:1.55;margin:0}
+.success{display:none;background:var(--soft);border-radius:18px;padding:22px 24px;margin-top:18px}
+.success.show{display:block}
+.success h3{margin-bottom:8px}
+.success p{color:var(--muted);margin:0 0 14px}
 
-/* Sections render fully visible on load and in full-page captures. */
-.reveal{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
-  .float-a,.float-b{animation:none}
-  .bar,.fill{transition:none}
+/* Penutup dan footer */
+.cta-band{padding:76px 0;background:#1a1a17;color:#f0eee6;border-radius:32px 32px 0 0}
+.cta-band .label,.cta-band p{color:#bdb9aa}
+.cta-band .ghost{border-color:#f0eee6}
+.cta-band .ghost:hover{color:#f0c9b4;border-color:#f0c9b4}
+.cta-band h2{max-width:760px;margin:14px 0 28px}
+footer{padding:52px 0 44px;background:var(--surface);border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:28px 40px;flex-wrap:wrap}
+footer p{color:var(--muted);font-size:14.5px;max-width:330px;margin:14px 0 0}
+footer .col a{display:flex;align-items:center;min-height:44px;padding:6px 0;text-decoration:none;font-size:15px}
+footer .col a:hover{text-decoration:underline;text-underline-offset:4px}
+footer .label{display:block;margin-bottom:8px}
+[hidden]{display:none!important}
+
+/* Menu ponsel */
+#menuDialog{border:0;padding:0;width:100%;max-width:none;height:100%;max-height:none;background:#141412;color:#fff}
+#menuDialog::backdrop{background:#141412}
+#menuDialog .inner{padding:24px 20px;max-width:1180px;margin:auto}
+#menuDialog .top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+#menuDialog .top span{font-weight:600;color:#c9c8bf}
+#closeMenu{background:#fff;color:#111;border:0;border-radius:999px;padding:10px 20px;font-weight:600;min-height:44px}
+#menuDialog nav{margin-top:8vh;display:grid}
+#menuDialog nav a{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:clamp(32px,8vw,54px);text-decoration:none;padding:14px 0;border-bottom:1px solid #33332e;line-height:1.15}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media(max-width:900px){
+ .hero-grid,.report,.split,.materi-grid{grid-template-columns:1fr}
+ .head{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .program{grid-template-columns:1fr;gap:18px}
+ .program .ph{aspect-ratio:16/9}
+ .materi-grid .ph{position:static}
+ .materi-grid .ph{aspect-ratio:16/9}
 }
-
-/* Responsive */
-@media(max-width:1020px){
-  .grid-4{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:repeat(2,1fr);gap:38px 24px}
-  .steps::before{display:none}
+@media(max-width:860px){
+ .navlinks{display:none}
+ .menu-btn{display:block}
+ nav.site .btn{display:none}
+ .hero{padding:40px 0 40px}
+ section.block{padding:50px 0}
+ .facts{grid-template-columns:1fr 1fr;margin-top:38px}
+ ol.steps li{grid-template-columns:48px 1fr}
+ ol.steps p{grid-column:2}
+ ol.weeks li{grid-template-columns:1fr;gap:8px}
+ .report-table .rrow{grid-template-columns:1fr;gap:5px}
+ .card{padding:24px}
+ form{padding:22px}
+ .panel{padding:20px}
+ .actions .btn{flex:1 1 auto}
 }
-@media(max-width:960px){
-  section{padding:64px 0}
-  .hero{padding:52px 0 56px}
-  .hero-grid,.lead-grid{grid-template-columns:1fr;gap:44px}
-  .grid-3{grid-template-columns:1fr;max-width:560px;margin-inline:auto}
-  nav.main,.header-cta{display:none}
-  .burger{display:grid}
-  .lead-copy h2{text-align:center}
-  .lead-copy .rule{margin-inline:auto}
-  .lead-copy>p{text-align:center}
+@media(max-width:560px){
+ .controls{padding:10px 12px}
+ .ctl{display:none}
+ .seg button{padding:9px 12px;font-size:13.5px}
+ .note{font-size:13px;margin-top:8px}
 }
-@media(max-width:640px){
-  .bar-suffix{display:none}
-  .wrap{width:calc(100% - 32px)}
-  .grid-4{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr;gap:34px}
-  .form-2col{grid-template-columns:1fr}
-  form.lead-form{padding:28px 22px}
-  .cta-band{padding:46px 24px}
-  .stats{gap:24px}
-  .stat b{font-size:1.55rem}
-  .float-a{right:0;top:0}
-  .float-b{left:0;bottom:0}
-  .float-card{padding:10px 14px}
-  .hero-visual{padding-top:34px;padding-bottom:38px}
-  .wa-float{display:none}
-  body{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-  .mobile-cta{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-  .mobile-cta .btn{flex:1;padding:13px 16px;min-height:50px;font-size:.95rem}
-  .mobile-cta .wa-btn{flex:none;width:52px;padding:0;background:var(--wa);border-radius:99px;display:grid;place-items:center;box-shadow:0 10px 24px rgba(34,193,94,.4)}
-  .mobile-cta .wa-btn svg{width:26px;height:26px;fill:#fff}
-  .footer-bottom{justify-content:center;text-align:center}
-}
+@media(max-width:420px){.fact strong{font-size:30px}.price{font-size:31px}}
 </style>
 </head>
 <body>
+<div id="site">
+<main id="page-landing">
+<nav class="site" aria-label="Utama">
+<a class="brand" href="#isi-landing"><span class="mark" aria-hidden="true">K</span>Kavira Learning</a>
+<div class="navlinks"><a href="#paket">Paket</a><a href="#materi">Materi</a><a href="#faq">Tanya jawab</a></div>
+<a class="btn" href="#daftar">Minta jadwal ngobrol</a><button type="button" class="menu-btn" data-menu aria-haspopup="dialog">Menu</button>
+</nav>
 
-<div class="template-bar"><strong>Landing Page Template</strong><span class="bar-suffix">Novara Learning — Corporate Learning Partner</span></div>
+<div class="hero" id="isi-landing"><div class="wrap"><div class="hero-grid">
+<div>
+<span class="label">Kavira Digital, angkatan baru sedang dibuka</span>
+<h1>Delapan minggu, tim Anda lebih beres kerja pakai komputer.</h1>
+<p class="lead">Kelas online buat karyawan kantor. Belajar spreadsheet, bikin slide, kerja dokumen bareng, dan memakai AI. Ketemu fasilitator dua kali seminggu, tugasnya dari pekerjaan peserta sendiri.</p>
+<div class="actions"><a class="btn" href="#daftar">Ngobrol dulu, gratis</a><a class="ghost" href="#paket">Bandingkan paketnya</a></div>
+<div class="panel" aria-label="Jadwal delapan minggu">
+<h2>Delapan minggu, dibagi empat blok</h2>
+<p class="sub">Tiap blok ditutup tugas dari meja kerja peserta. Fasilitator memeriksa dan mengomentari satu per satu.</p>
+<div class="prow"><b>Minggu 1–2, data yang rapi</b><span class="when">Spreadsheet yang benar, rumus yang memang dipakai tiap hari</span></div>
+<div class="prow"><b>Minggu 3–4, presentasi</b><span class="when">Satu pesan per slide, kesimpulan ditaruh di depan</span></div>
+<div class="prow"><b>Minggu 5–6, kerja bareng</b><span class="when">Dokumen bersama dan rapat 30 menit yang ada tindak lanjutnya</span></div>
+<div class="prow"><b>Minggu 7–8, AI dan proyek akhir</b><span class="when">AI buat draf dan ringkasan, ditutup proyek dari pekerjaan sendiri</span></div>
+</div>
+</div>
+<figure class="hero-photo"><div class="ph">
+<img src="assets/photo-1.jpg" alt="Empat karyawan mengelilingi satu laptop sambil berdiskusi" width="1600" height="1200"></div>
+<figcaption>Tugas kelas dikerjakan bareng, pakai file yang memang lagi mereka pegang di kantor.</figcaption>
+</figure>
+</div>
+<div class="facts">
+<div class="fact"><strong>8 minggu</strong><span>dari tes awal sampai proyek akhir</span></div>
+<div class="fact"><strong>16 sesi</strong><span>sesi langsung, semuanya direkam</span></div>
+<div class="fact"><strong>25 orang</strong><span>batas peserta satu angkatan</span></div>
+<div class="fact"><strong>1 proyek</strong><span>proyek akhir dari pekerjaan peserta sendiri</span></div>
+</div></div></div>
 
-<header>
-  <div class="wrap header-in">
-    <a class="logo" href="#atas" aria-label="Novara Learning">
-      <span class="logo-badge">N</span>
-      <span class="logo-name">NOVARA<small>LEARNING</small></span>
-    </a>
-    <nav class="main" aria-label="Navigasi utama">
-      <a href="#program">Program</a>
-      <a href="#manfaat">Manfaat</a>
-      <a href="#testimoni">Testimoni</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn btn-primary header-cta" href="#konsultasi">Konsultasi Gratis</a>
-    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-  <div class="wrap mobile-nav" id="mobileNav">
-    <a href="#program">Program</a>
-    <a href="#manfaat">Manfaat</a>
-    <a href="#testimoni">Testimoni</a>
-    <a href="#faq">FAQ</a>
-    <a class="btn btn-primary" href="#konsultasi">Jadwalkan Konsultasi Gratis</a>
-  </div>
-</header>
+<section class="block" id="paket"><div class="wrap">
+<div class="head"><h2>Harga per orang. Tidak ada tagihan susulan.</h2><p>Tes awal, sertifikat, dan rekap buat HR sudah termasuk di semua paket.</p></div>
+<div class="cards">
+<article class="card"><h3>Dasar</h3><p class="for">Buat tim yang baru mulai dan mau fondasinya dulu.</p><div class="price">Rp 1,9 jt <small>per peserta</small></div><ul class="tick"><li>4 minggu, belajar mandiri</li><li>Spreadsheet dan dokumen</li><li>Kuis dan sertifikat</li><li>Tanya jawab lewat email</li></ul><a class="outline" href="#daftar" data-paket="Dasar, Rp 1,9 jt per peserta">Ambil yang Dasar</a></article>
+<article class="card pop"><span class="pop-tag">16 sesi langsung</span><h3>Kavira Digital</h3><p class="for">Paket lengkap delapan minggu, didampingi fasilitator.</p><div class="price">Rp 3,9 jt <small>per peserta</small></div><ul class="tick"><li>8 minggu, 16 sesi langsung</li><li>Spreadsheet, slide, kerja bareng, AI</li><li>Proyek akhir dari pekerjaan peserta</li><li>Tugas dikomentari fasilitator satu per satu</li><li>Laporan 30 hari buat HR</li></ul><a class="btn" href="#daftar" data-paket="Kavira Digital, Rp 3,9 jt per peserta">Ambil Kavira Digital</a></article>
+<article class="card"><h3>Korporat</h3><p class="for">Buat perusahaan yang mau kelas dan materinya sendiri.</p><div class="price">Dihitung bareng</div><ul class="tick"><li>Kelas khusus karyawan Anda</li><li>Materi diambil dari kasus internal</li><li>Atasan peserta ikut didampingi</li><li>Jam kelas mengikuti jadwal tim</li></ul><a class="outline" href="#daftar" data-paket="Korporat, dihitung bareng">Bahas yang Korporat</a></article>
+</div></div></section>
 
-<main id="atas">
+<section class="block" id="materi"><div class="wrap">
+<div class="head"><h2>Isi materinya, per dua minggu.</h2><p>Urutannya disengaja. Data dibereskan dulu, baru presentasi dan AI menyusul di atasnya.</p></div>
+<div class="materi-grid">
+<ol class="weeks">
+<li><span class="week">Minggu 1–2</span><h3>Data yang rapi</h3><p>Spreadsheet (lembar kerja angka) yang tidak berantakan: rumus yang kepakai sehari-hari, ringkasan data, dan cara mengecek angka sebelum dikirim ke atasan.</p></li>
+<li><span class="week">Minggu 3–4</span><h3>Slide yang gampang diikuti</h3><p>Satu pesan per slide, grafik yang terbaca dari jauh, dan presentasi yang dibuka dengan kesimpulan. Latar belakang panjang kami potong.</p></li>
+<li><span class="week">Minggu 5–6</span><h3>Kerja bareng lewat layar</h3><p>Dokumen bersama, rapat 30 menit, dan tindak lanjut yang tercatat rapi. Tidak hilang tenggelam di grup chat.</p></li>
+<li><span class="week">Minggu 7–8</span><h3>AI buat kerjaan kantor</h3><p>Menyusun draf, merangkum, dan mengecek hasil AI. Sekalian dibahas data perusahaan mana saja yang tidak boleh dimasukkan ke alat AI.</p></li>
+</ol>
+<div class="ph"><img src="assets/photo-2.jpg" alt="Fasilitator berbicara ke peserta yang duduk sambil mencatat" width="1536" height="1024" loading="lazy"></div>
+</div></div></section>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">Corporate Learning Partner</span>
-        <h1>Training Tim yang Hasilnya <span class="grad-text">Terukur</span>, Bukan Sekadar Seremonial.</h1>
-        <p class="sub">Novara Learning membantu perusahaan merancang program pelatihan yang nyambung dengan target bisnis — dari asesmen kebutuhan, pelaksanaan, sampai laporan dampak yang bisa Anda tunjukkan ke manajemen.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="#konsultasi">Jadwalkan Konsultasi Gratis
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-          <a class="btn btn-ghost" href="#program">Lihat Program</a>
-        </div>
-        <p class="hero-note">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-          Sesi konsultasi 30 menit, tanpa kewajiban apa pun.
-        </p>
-        <div class="stats">
-          <div class="stat"><b><span data-count="250">0</span>+</b><span>Online Courses</span></div>
-          <div class="stat"><b><span data-count="15">0</span>+</b><span>Tahun Pengalaman</span></div>
-          <div class="stat"><b><span data-count="120">0</span>+</b><span>Perusahaan Klien</span></div>
-        </div>
-      </div>
-
-      <div class="hero-visual" aria-hidden="true">
-        <div class="float-card float-a">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
-          <span><b>+38%</b><span>Skor Kompetensi Tim</span></span>
-        </div>
-        <div class="dash">
-          <div class="dash-head">
-            <span class="dot" style="background:#ff5da2"></span>
-            <span class="dot" style="background:#f59e0b"></span>
-            <span class="dot" style="background:#22c15e"></span>
-            <span>Learning Dashboard</span>
-            <em>Live</em>
-          </div>
-          <p class="dash-title">Progres Program Leadership 2026</p>
-          <p class="dash-sub">Rata-rata penyelesaian modul per bulan</p>
-          <div class="chart" id="chart">
-            <div class="bar" data-h="34%"></div>
-            <div class="bar" data-h="48%"></div>
-            <div class="bar" data-h="57%"></div>
-            <div class="bar" data-h="69%"></div>
-            <div class="bar" data-h="84%"></div>
-            <div class="bar" data-h="96%"></div>
-          </div>
-          <div class="chart-labels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span></div>
-          <div class="progress-row">
-            <span class="avatar">AP</span>
-            <div class="progress-meta"><b>Divisi Operasional</b><div class="track"><div class="fill" data-w="92%"></div></div></div>
-            <output>92%</output>
-          </div>
-          <div class="progress-row">
-            <span class="avatar b">SW</span>
-            <div class="progress-meta"><b>Divisi Penjualan</b><div class="track"><div class="fill" data-w="85%"></div></div></div>
-            <output>85%</output>
-          </div>
-          <div class="progress-row">
-            <span class="avatar c">RA</span>
-            <div class="progress-meta"><b>Divisi Teknologi</b><div class="track"><div class="fill" data-w="78%"></div></div></div>
-            <output>78%</output>
-          </div>
-        </div>
-        <div class="float-card float-b">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-          <span><b>98% Peserta Puas</b><span>Dari survei pasca-training</span></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="wrap trust">
-      <p>Dipercaya oleh tim HR &amp; L&amp;D di berbagai industri</p>
-      <div class="trust-row">
-        <span class="client"><i>A</i>PT Aruna Manufaktur</span>
-        <span class="client"><i>K</i>PT Kirana Retail Nusantara</span>
-        <span class="client"><i>S</i>PT Samudra Logistik</span>
-        <span class="client"><i>C</i>PT Cakra Teknologi</span>
-        <span class="client"><i>B</i>PT Bina Finance</span>
-        <span class="client"><i>G</i>PT Graha Properti</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- PAIN POINTS -->
-  <section>
-    <div class="wrap">
-      <h2 class="reveal">Kenapa Banyak Program Training <span class="grad-text">Gagal Memberi Dampak?</span></h2>
-      <div class="rule"></div>
-      <p class="lede reveal">Budget training sudah keluar, sertifikat sudah dibagikan, tapi kinerja tim tidak bergerak. Biasanya masalahnya ada di tiga hal ini.</p>
-      <div class="grid-3">
-        <article class="card pain reveal">
-          <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span>
-          <h3>Tidak Nyambung dengan Kebutuhan Bisnis</h3>
-          <p>Program dipilih karena tren, bukan karena gap kompetensi yang benar-benar menghambat target perusahaan Anda.</p>
-        </article>
-        <article class="card pain reveal">
-          <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-          <h3>Materi Generik, Cepat Dilupakan</h3>
-          <p>Slide yang sama untuk semua industri membuat peserta pasif. Tanpa konteks pekerjaan mereka, materi menguap dalam hitungan minggu.</p>
-        </article>
-        <article class="card pain reveal">
-          <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6" stroke-dasharray="3 4"/></svg></span>
-          <h3>Hasilnya Sulit Dibuktikan</h3>
-          <p>Tidak ada baseline, tidak ada tindak lanjut. Saat manajemen bertanya soal dampaknya, tim HR tidak punya data untuk menjawab.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- BENEFITS -->
-  <section class="alt" id="manfaat">
-    <div class="wrap">
-      <h2 class="reveal">Yang Anda Dapatkan <span class="grad-text">Bersama Novara</span></h2>
-      <div class="rule"></div>
-      <p class="lede reveal">Kami merancang setiap program dari data kebutuhan tim Anda, lalu mengawal hasilnya sampai terukur.</p>
-      <div class="grid-4">
-        <article class="card reveal">
-          <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
-          <h3>Program Sesuai Kebutuhan</h3>
-          <p>Dimulai dari asesmen gap kompetensi, materi disusun mengikuti proses dan tantangan nyata di perusahaan Anda.</p>
-        </article>
-        <article class="card reveal">
-          <span class="icon-badge violet"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><path d="M22 10v6"/></svg></span>
-          <h3>Fasilitator Praktisi</h3>
-          <p>Pengajar adalah praktisi industri dengan pengalaman lapangan, bukan sekadar pembaca slide.</p>
-        </article>
-        <article class="card reveal">
-          <span class="icon-badge sky"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>
-          <h3>Dashboard Progres Real-Time</h3>
-          <p>Pantau kehadiran, penyelesaian modul, dan skor peserta dari satu dashboard yang bisa diakses kapan saja.</p>
-        </article>
-        <article class="card reveal">
-          <span class="icon-badge pink"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span>
-          <h3>Laporan Dampak Terukur</h3>
-          <p>Perbandingan sebelum dan sesudah program, lengkap dengan rekomendasi tindak lanjut untuk manajemen.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROGRAMS -->
-  <section id="program">
-    <div class="wrap">
-      <h2 class="reveal">Program <span class="grad-text">Unggulan</span> Kami</h2>
-      <div class="rule"></div>
-      <p class="lede reveal">Paket fleksibel untuk tim 20–500 peserta. Hubungi kami untuk penawaran yang disesuaikan dengan skala dan kebutuhan perusahaan Anda.</p>
-      <div class="grid-3" style="margin-top:66px">
-        <article class="card program reveal">
-          <span class="tag">Live Class</span>
-          <h3>Novara Live Learning</h3>
-          <p class="desc">Kelas interaktif bersama fasilitator, tatap muka atau virtual, dengan studi kasus dari industri Anda.</p>
-          <p class="capacity">Untuk tim 20–100 peserta</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Sesi live bersama fasilitator praktisi</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Studi kasus &amp; simulasi peran</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Pre-test &amp; post-test kompetensi</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Sertifikat penyelesaian</li>
-          </ul>
-          <a class="btn btn-ghost" href="#konsultasi">Minta Penawaran</a>
-        </article>
-
-        <article class="card program featured reveal">
-          <span class="popular">Paling Populer</span>
-          <span class="tag">Digital / LMS</span>
-          <h3>Novara Digital Learning</h3>
-          <p class="desc">Platform belajar mandiri dengan 250+ kursus siap pakai, bisa diakses tim Anda kapan saja dari mana saja.</p>
-          <p class="capacity">Untuk tim 50–500 peserta</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Akses 250+ online courses</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Learning path per divisi &amp; jabatan</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Dashboard progres real-time</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Pengingat &amp; gamifikasi peserta</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Laporan bulanan untuk HR</li>
-          </ul>
-          <a class="btn btn-white" href="#konsultasi">Jadwalkan Konsultasi Gratis</a>
-        </article>
-
-        <article class="card program reveal">
-          <span class="tag">Custom Content</span>
-          <h3>Novara Learning Studio</h3>
-          <p class="desc">Produksi materi training khusus perusahaan Anda: video, modul interaktif, dan asesmen berbasis SOP internal.</p>
-          <p class="capacity">Untuk kebutuhan spesifik perusahaan</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Video training dengan branding Anda</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Modul interaktif &amp; kuis asesmen</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Materi dari SOP &amp; proses internal</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Revisi sampai siap rilis</li>
-          </ul>
-          <a class="btn btn-ghost" href="#konsultasi">Minta Penawaran</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section class="alt">
-    <div class="wrap">
-      <h2 class="reveal">Cara Kerja <span class="grad-text">Kami</span></h2>
-      <div class="rule"></div>
-      <p class="lede reveal">Empat langkah yang jelas dari konsultasi pertama sampai laporan dampak di tangan Anda.</p>
-      <div class="steps">
-        <div class="step reveal">
-          <span class="step-num">1</span>
-          <h3>Konsultasi &amp; Asesmen</h3>
-          <p>Kami memetakan gap kompetensi dan target bisnis yang ingin dicapai lewat program ini.</p>
-        </div>
-        <div class="step reveal">
-          <span class="step-num">2</span>
-          <h3>Desain Program</h3>
-          <p>Kurikulum, format, dan jadwal disusun mengikuti ritme kerja dan budaya perusahaan Anda.</p>
-        </div>
-        <div class="step reveal">
-          <span class="step-num">3</span>
-          <h3>Pelaksanaan</h3>
-          <p>Training berjalan dengan pendampingan penuh, peserta terpantau lewat dashboard progres.</p>
-        </div>
-        <div class="step reveal">
-          <span class="step-num">4</span>
-          <h3>Evaluasi &amp; Laporan Dampak</h3>
-          <p>Anda menerima laporan hasil terukur beserta rekomendasi langkah berikutnya.</p>
-        </div>
-      </div>
-      <p class="center" style="margin-top:52px">
-        <a class="btn btn-primary" href="#konsultasi">Mulai dari Langkah Pertama — Gratis</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section id="testimoni">
-    <div class="wrap">
-      <h2 class="reveal">Kata <span class="grad-text">Klien Kami</span></h2>
-      <div class="rule"></div>
-      <p class="lede reveal">Tim HR dan L&amp;D dari berbagai industri sudah merasakan bedanya program yang dirancang dari data.</p>
-      <div class="grid-3">
-        <article class="card quote reveal">
-          <span class="stars" aria-label="Rating 5 dari 5">★★★★★</span>
-          <blockquote>“Untuk pertama kalinya, laporan training kami punya angka yang bisa dipertanggungjawabkan ke direksi. Skor kompetensi supervisor naik konsisten dalam dua kuartal.”</blockquote>
-          <div class="quote-who">
-            <span class="avatar">AP</span>
-            <span><b>Andi Pratama</b><span>HR Manager, PT Aruna Manufaktur</span></span>
-          </div>
-        </article>
-        <article class="card quote reveal">
-          <span class="stars" aria-label="Rating 5 dari 5">★★★★★</span>
-          <blockquote>“Materi leadership-nya terasa relevan karena studi kasusnya dari dunia retail. Tim store manager kami jauh lebih aktif berdiskusi dibanding training sebelumnya.”</blockquote>
-          <div class="quote-who">
-            <span class="avatar b">SW</span>
-            <span><b>Sari Wulandari</b><span>Head of L&amp;D, PT Kirana Retail Nusantara</span></span>
-          </div>
-        </article>
-        <article class="card quote reveal">
-          <span class="stars" aria-label="Rating 5 dari 5">★★★★★</span>
-          <blockquote>“Dashboard-nya memudahkan kami memantau 300-an peserta tanpa rekap manual. Onboarding karyawan baru sekarang selesai dua minggu lebih cepat.”</blockquote>
-          <div class="quote-who">
-            <span class="avatar c">RA</span>
-            <span><b>Rina Amelia</b><span>People Development Lead, PT Cakra Teknologi</span></span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="alt" id="faq">
-    <div class="wrap">
-      <h2 class="reveal">Pertanyaan yang <span class="grad-text">Sering Diajukan</span></h2>
-      <div class="rule"></div>
-      <div class="faq-list">
-        <div class="faq">
-          <button type="button" aria-expanded="false">Apakah program bisa disesuaikan dengan kebutuhan perusahaan kami?
-            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Bisa. Setiap program dimulai dari asesmen kebutuhan, lalu materi, studi kasus, dan formatnya disesuaikan dengan industri, proses kerja, dan target kompetensi perusahaan Anda.</div>
-        </div>
-        <div class="faq">
-          <button type="button" aria-expanded="false">Programnya online, offline, atau bisa keduanya?
-            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Keduanya bisa, termasuk format hybrid. Kelas live dapat berjalan tatap muka di kantor Anda atau virtual, sementara materi digital bisa diakses peserta secara mandiri kapan saja.</div>
-        </div>
-        <div class="faq">
-          <button type="button" aria-expanded="false">Berapa jumlah peserta minimum dan maksimum?
-            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Paket kami fleksibel untuk tim 20–500 peserta. Untuk jumlah di luar rentang tersebut, tim kami akan menyusun skema khusus saat sesi konsultasi.</div>
-        </div>
-        <div class="faq">
-          <button type="button" aria-expanded="false">Bagaimana kami tahu programnya berhasil?
-            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Kami mengukur baseline kompetensi sebelum program, memantau progres lewat dashboard selama pelaksanaan, lalu menyerahkan laporan dampak berisi perbandingan hasil dan rekomendasi tindak lanjut.</div>
-        </div>
-        <div class="faq">
-          <button type="button" aria-expanded="false">Berapa lama sampai program bisa dimulai?
-            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-          </button>
-          <div class="faq-body">Umumnya 2–4 minggu sejak konsultasi pertama, tergantung tingkat penyesuaian materi. Jadwal pelaksanaan mengikuti kalender kerja perusahaan Anda, termasuk sesi di luar jam operasional bila diperlukan.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LEAD FORM -->
-  <section class="lead" id="konsultasi">
-    <div class="wrap lead-grid">
-      <div class="lead-copy">
-        <span class="eyebrow">Konsultasi Gratis</span>
-        <h2 style="margin-top:18px">Ceritakan Kebutuhan Training <span class="grad-text">Tim Anda</span></h2>
-        <div class="rule"></div>
-        <p>Isi form di samping, tim kami akan menghubungi Anda untuk menjadwalkan sesi konsultasi 30 menit. Tanpa kewajiban, tanpa tekanan untuk membeli.</p>
-        <ul class="lead-points">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Pemetaan gap kompetensi awal</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Rekomendasi program &amp; format yang tepat</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Estimasi investasi yang transparan</li>
-        </ul>
-        <div class="contact-card" id="whatsapp">
-          <a class="contact-row" href="#whatsapp">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
-            <span><small>WhatsApp</small>+62 812-3456-7890</span>
-          </a>
-          <a class="contact-row" href="mailto:hello@novaralearning.id">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></span>
-            <span><small>Email</small>hello@novaralearning.id</span>
-          </a>
-          <span class="contact-row">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-            <span><small>Kantor</small>Jl. Jenderal Sudirman Kav. 52, Jakarta Selatan 12190</span>
-          </span>
-        </div>
-      </div>
-
-      <form class="lead-form" id="leadForm" novalidate>
-        <h3>Jadwalkan Konsultasi Gratis</h3>
-        <p>Lengkapi data berikut, kami balas maksimal 1 hari kerja.</p>
-        <div class="form-2col">
-          <div class="field">
-            <label for="fNama">Nama Lengkap</label>
-            <input id="fNama" name="nama" type="text" autocomplete="name" placeholder="Nama Anda" required>
-            <span class="err">Mohon isi nama Anda.</span>
-          </div>
-          <div class="field">
-            <label for="fPerusahaan">Perusahaan</label>
-            <input id="fPerusahaan" name="perusahaan" type="text" autocomplete="organization" placeholder="Nama perusahaan" required>
-            <span class="err">Mohon isi nama perusahaan.</span>
-          </div>
-        </div>
-        <div class="form-2col">
-          <div class="field">
-            <label for="fEmail">Email Kerja</label>
-            <input id="fEmail" name="email" type="email" autocomplete="email" placeholder="nama@perusahaan.id" required>
-            <span class="err">Mohon isi email yang valid.</span>
-          </div>
-          <div class="field">
-            <label for="fWa">Nomor WhatsApp</label>
-            <input id="fWa" name="whatsapp" type="tel" autocomplete="tel" placeholder="08xx-xxxx-xxxx" required>
-            <span class="err">Mohon isi nomor WhatsApp Anda.</span>
-          </div>
-        </div>
-        <div class="field">
-          <label for="fKebutuhan">Kebutuhan Training</label>
-          <select id="fKebutuhan" name="kebutuhan" required>
-            <option value="">Pilih kebutuhan utama…</option>
-            <option>Leadership &amp; Management</option>
-            <option>Sales &amp; Customer Service</option>
-            <option>Digital Skills &amp; Data</option>
-            <option>Onboarding Karyawan Baru</option>
-            <option>Novara Digital Learning (LMS)</option>
-            <option>Novara Learning Studio (Materi Khusus)</option>
-            <option>Lainnya</option>
-          </select>
-          <span class="err">Mohon pilih kebutuhan training.</span>
-        </div>
-        <div class="field">
-          <label for="fPesan">Pesan <span style="color:var(--muted);font-weight:600">(opsional)</span></label>
-          <textarea id="fPesan" name="pesan" placeholder="Ceritakan singkat jumlah peserta, target, atau jadwal yang Anda inginkan…"></textarea>
-        </div>
-        <button class="btn btn-primary" type="submit">Kirim &amp; Jadwalkan Konsultasi
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </button>
-        <p class="form-privacy">Data Anda hanya digunakan untuk keperluan konsultasi ini.</p>
-      </form>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="final-cta" style="padding-top:84px">
-    <div class="wrap">
-      <div class="cta-band reveal">
-        <h2>Siap Membuat Training Tim Anda Lebih Berdampak?</h2>
-        <p>Mulai dengan satu sesi konsultasi gratis. Kami bantu petakan kebutuhan tim Anda dan susun langkah pertamanya.</p>
-        <a class="btn btn-white" href="#konsultasi">Jadwalkan Konsultasi Gratis</a>
-      </div>
-    </div>
-  </section>
-
+<section class="block" id="faq"><div class="wrap split">
+<div><h2 style="margin-bottom:30px">Yang biasanya ditanyakan HR.</h2>
+<div class="faq">
+<details open><summary>Karyawan kami sibuk. Seminggu habis berapa jam?</summary><div class="ans"><p>Dua sesi langsung, masing-masing 90 menit, plus tugas sekitar sejam. Tugasnya memakai pekerjaan mereka sendiri, jadi bukan tambahan di luar jam kerja.</p></div></details>
+<details><summary>Boleh mulai dari tim kecil dulu?</summary><div class="ans"><p>Boleh, dan memang begitu kebanyakan klien mulai. Satu angkatan 15 sampai 25 orang dulu, laporan 30 harinya keluar, baru memutuskan lanjut ke divisi lain.</p></div></details>
+<details><summary>HR menerima laporan apa saja?</summary><div class="ans"><p>Rekap siapa yang tuntas, nilai tes awal dan akhir, proyek yang dikerjakan peserta, dan saran tindak lanjut dari kami.</p></div></details>
+<details><summary>Kalau peserta ketinggalan sesi, bagaimana?</summary><div class="ans"><p>Rekamannya kami bagikan. Fasilitator juga buka jam tanya jawab tiap minggu, jadi yang ketinggalan bisa mengejar di situ.</p></div></details>
+</div></div>
+<div id="daftar"><h2 style="margin-bottom:12px">Minta jadwal ngobrol, gratis.</h2>
+<p style="color:var(--muted);margin:0 0 24px">Tiga puluh menit lewat telepon atau video call. Tidak ada kewajiban membeli sesudahnya. Email Anda kami balas paling lambat hari kerja berikutnya.</p>
+<form id="form" novalidate>
+<label>Nama lengkap<input name="nama" autocomplete="name" placeholder="Nama Anda" aria-describedby="err-nama"><span class="err" id="err-nama">Namanya belum diisi.</span></label>
+<label>Email kantor<input name="email" type="email" autocomplete="email" placeholder="nama@perusahaan.co.id" aria-describedby="err-email"><span class="err" id="err-email">Emailnya sepertinya salah ketik. Coba periksa lagi.</span></label>
+<label>Perusahaan<input name="perusahaan" autocomplete="organization" placeholder="Nama perusahaan" aria-describedby="err-perusahaan"><span class="err" id="err-perusahaan">Nama perusahaannya belum diisi.</span></label>
+<label>Paket yang dilirik<select name="paket"><option>Kavira Digital, Rp 3,9 jt per peserta</option><option>Dasar, Rp 1,9 jt per peserta</option><option>Korporat, dihitung bareng</option><option>Belum tahu, minta saran dulu</option></select></label>
+<label>Kebutuhan tim Anda<textarea name="pesan" rows="3" placeholder="Singkat saja, misalnya: 40 staf admin, mau mulai bulan depan"></textarea></label>
+<button class="btn" type="submit">Susun emailnya</button>
+<p class="form-note">Tombol ini membuka aplikasi email Anda, isinya sudah kami tuliskan. Tinggal periksa, lalu kirim.</p>
+</form>
+<div class="success" id="success" role="status"><h3 id="successTitle">Draf emailnya sudah jadi.</h3>
+<p id="successText"></p>
+<a class="ghost" id="successLink" href="mailto:hello@kaviralearning.id">Buka drafnya lagi</a></div>
+</div></div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <a class="logo" href="#atas" aria-label="Novara Learning">
-          <span class="logo-badge">N</span>
-          <span class="logo-name">NOVARA<small>LEARNING</small></span>
-        </a>
-        <p class="footer-about">PT Novara Learning Indonesia — partner corporate learning untuk program pelatihan yang terukur dan berdampak.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Jelajahi</h4>
-        <a href="#program">Program</a>
-        <a href="#manfaat">Manfaat</a>
-        <a href="#testimoni">Testimoni</a>
-        <a href="#faq">FAQ</a>
-      </div>
-      <div class="footer-col">
-        <h4>Hubungi Kami</h4>
-        <span>Jl. Jenderal Sudirman Kav. 52,<br>Jakarta Selatan 12190</span>
-        <a href="mailto:hello@novaralearning.id">hello@novaralearning.id</a>
-        <a href="#whatsapp">WhatsApp +62 812-3456-7890</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Novara Learning. Seluruh hak cipta dilindungi.</span>
-      <span>Landing Page Template</span>
-    </div>
-  </div>
-</footer>
-
-<a class="wa-float" href="#whatsapp" aria-label="Chat WhatsApp Novara Learning">
-  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4a11.9 11.9 0 0 0 5.8 1.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-3.3.8.9-3.2-.3-.4a9.8 9.8 0 0 1-1.5-5.3C6.1 9.6 10.5 5.2 16 5.2s9.9 4.4 9.9 9.8-4.4 9.8-9.9 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.6l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg>
-</a>
-
-<div class="mobile-cta">
-  <a class="btn btn-primary" href="#konsultasi">Konsultasi Gratis</a>
-  <a class="wa-btn" href="#whatsapp" aria-label="Chat WhatsApp Novara Learning">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4a11.9 11.9 0 0 0 5.8 1.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-3.3.8.9-3.2-.3-.4a9.8 9.8 0 0 1-1.5-5.3C6.1 9.6 10.5 5.2 16 5.2s9.9 4.4 9.9 9.8-4.4 9.8-9.9 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.6l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg>
-  </a>
+<footer><div class="wrap foot">
+<div><a class="brand" href="#isi-landing" style="margin:0"><span class="mark" aria-hidden="true">K</span>Kavira Learning</a><p>PT Kavira Learning Indonesia. Training kepemimpinan, digital, dan layanan buat tim di Indonesia.</p></div>
+<div class="col"><span class="label">Program</span><a href="https://yanuarmdhn.github.io/novara-learning-template/#program">Kavira Live</a><a href="#paket">Kavira Digital</a><a href="https://yanuarmdhn.github.io/novara-learning-template/#program">Kavira Studio</a></div>
+<div class="col"><span class="label">Perusahaan</span><a href="https://yanuarmdhn.github.io/novara-learning-template/#cara">Cara kerja</a><a href="https://yanuarmdhn.github.io/novara-learning-template/#laporan">Laporan 30 hari</a><a href="https://yanuarmdhn.github.io/novara-learning-template/#kontak">Kontak</a></div>
+<div><span class="label">Jakarta</span><p style="margin-top:0">Jl. Sudirman Kav. 21<br>Jakarta Selatan<br>hello@kaviralearning.id</p></div>
+</div></footer>
 </div>
 
-<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal">
-    <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
-    <h3 id="modalTitle">Terima Kasih!</h3>
-    <p id="modalText">Terima kasih, tim kami akan menghubungi Anda untuk menjadwalkan sesi konsultasi gratis.</p>
-    <button class="btn btn-primary" id="modalClose" type="button">Siap, Ditunggu</button>
-  </div>
 </div>
+
+<dialog id="menuDialog" aria-label="Menu">
+<div class="inner">
+<div class="top"><span>Kavira Learning</span><button type="button" id="closeMenu">Tutup</button></div>
+<nav id="dialogLinks" aria-label="Menu ponsel"></nav>
+</div></dialog>
 
 <script>
-(function(){
-  "use strict";
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll('[data-paket]').forEach(function(a){a.addEventListener('click',function(){
+ var sel=document.querySelector('select[name="paket"]');
+ for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===a.dataset.paket){sel.selectedIndex=i;break}}});});
 
-  /* Mobile nav */
-  var burger = document.getElementById("burger");
-  var mobileNav = document.getElementById("mobileNav");
-  burger.addEventListener("click", function(){
-    var open = mobileNav.classList.toggle("open");
-    burger.setAttribute("aria-expanded", open ? "true" : "false");
-    burger.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
-  });
-  mobileNav.querySelectorAll("a").forEach(function(a){
-    a.addEventListener("click", function(){
-      mobileNav.classList.remove("open");
-      burger.setAttribute("aria-expanded", "false");
-    });
-  });
+var dialog=document.getElementById('menuDialog');
+document.querySelectorAll('[data-menu]').forEach(function(b){b.addEventListener('click',function(){
+ var links=[["Paket","#paket"],["Materi","#materi"],["Tanya jawab","#faq"],["Minta jadwal","#daftar"]];
+ document.getElementById('dialogLinks').innerHTML=links.map(function(l){return '<a href="'+l[1]+'">'+l[0]+'</a>'}).join('');
+ dialog.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){dialog.close()})});
+ if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');
+ document.getElementById('closeMenu').focus();});});
+document.getElementById('closeMenu').addEventListener('click',function(){dialog.close()});
+dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close()});
 
-  /* FAQ accordion */
-  document.querySelectorAll(".faq > button").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      var item = btn.parentElement;
-      var wasOpen = item.classList.contains("open");
-      document.querySelectorAll(".faq.open").forEach(function(other){
-        other.classList.remove("open");
-        other.querySelector("button").setAttribute("aria-expanded", "false");
-      });
-      if (!wasOpen) {
-        item.classList.add("open");
-        btn.setAttribute("aria-expanded", "true");
-      }
-    });
-  });
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();
+ var f=e.target,ok=true,firstBad=null;
+ function check(name,valid){
+  var field=f.elements[name],err=document.getElementById('err-'+name);
+  err.style.display=valid?'none':'block';
+  field.setAttribute('aria-invalid',String(!valid));
+  if(!valid){ok=false;if(!firstBad)firstBad=field}}
+ check('nama',f.elements.nama.value.trim().length>1);
+ check('email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.elements.email.value.trim()));
+ check('perusahaan',f.elements.perusahaan.value.trim().length>1);
+ if(!ok){firstBad.focus();return}
+ var paket=f.elements.paket.value;
+ var subject='Minta jadwal ngobrol, '+paket.split(',')[0]+', '+f.elements.perusahaan.value.trim();
+ var body='Halo tim Kavira,\n\nSaya '+f.elements.nama.value.trim()+' dari '+f.elements.perusahaan.value.trim()+'.'
+  +'\nPaket yang kami lirik: '+paket+'.'
+  +(f.elements.pesan.value.trim()?'\nKebutuhan tim kami: '+f.elements.pesan.value.trim():'')
+  +'\n\nBoleh minta jadwal ngobrol 30 menit minggu ini? Terima kasih.';
+ var href='mailto:hello@kaviralearning.id?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+ document.getElementById('successTitle').textContent='Draf emailnya sudah jadi, '+f.elements.nama.value.trim().split(' ')[0]+'.';
+ document.getElementById('successText').textContent='Aplikasi email Anda terbuka dengan draf soal paket '+paket.split(',')[0]+' untuk '+f.elements.perusahaan.value.trim()+'. Periksa sebentar, lalu kirim dari sana. Kami balas paling lambat hari kerja berikutnya.';
+ document.getElementById('successLink').href=href;
+ document.getElementById('success').classList.add('show');
+ window.location.href=href;});
 
-  /* Hero chart + progress animation */
-  function animateHero(){
-    document.querySelectorAll(".bar").forEach(function(bar, i){
-      bar.style.height = "12%";
-      setTimeout(function(){ bar.style.height = bar.getAttribute("data-h"); }, reduced ? 0 : 60 + i * 70);
-    });
-    document.querySelectorAll(".fill").forEach(function(fill, i){
-      fill.style.width = "0%";
-      setTimeout(function(){ fill.style.width = fill.getAttribute("data-w"); }, reduced ? 0 : 200 + i * 110);
-    });
-  }
-  animateHero();
-
-  /* Count-up stats */
-  function countUp(el){
-    var target = parseInt(el.getAttribute("data-count"), 10);
-    if (reduced) { el.textContent = target; return; }
-    var start = null, dur = 900;
-    function tick(ts){
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-  document.querySelectorAll("[data-count]").forEach(countUp);
-
-  /* Reveal on scroll */
-  if ("IntersectionObserver" in window && !reduced) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
-  } else {
-    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
-  }
-
-  /* Lead form */
-  var form = document.getElementById("leadForm");
-  var backdrop = document.getElementById("modalBackdrop");
-  var modalText = document.getElementById("modalText");
-  var modalClose = document.getElementById("modalClose");
-
-  function validateField(input){
-    var field = input.closest(".field");
-    var valid = input.checkValidity() && input.value.trim() !== "";
-    field.classList.toggle("invalid", !valid);
-    return valid;
-  }
-  form.querySelectorAll("[required]").forEach(function(input){
-    input.addEventListener("blur", function(){ validateField(input); });
-    input.addEventListener("input", function(){
-      if (input.closest(".field").classList.contains("invalid")) validateField(input);
-    });
-    input.addEventListener("change", function(){ validateField(input); });
-  });
-
-  form.addEventListener("submit", function(e){
-    e.preventDefault();
-    var firstInvalid = null;
-    form.querySelectorAll("[required]").forEach(function(input){
-      if (!validateField(input) && !firstInvalid) firstInvalid = input;
-    });
-    if (firstInvalid) { firstInvalid.focus(); return; }
-    var nama = document.getElementById("fNama").value.trim().split(" ")[0];
-    modalText.textContent = "Terima kasih, " + nama + ". Tim kami akan menghubungi Anda untuk menjadwalkan sesi konsultasi gratis.";
-    backdrop.classList.add("open");
-    modalClose.focus();
-    form.reset();
-  });
-
-  function closeModal(){ backdrop.classList.remove("open"); }
-  modalClose.addEventListener("click", closeModal);
-  backdrop.addEventListener("click", function(e){ if (e.target === backdrop) closeModal(); });
-  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeModal(); });
-})();
 </script>
-</body>
-</html>
+</body></html>
